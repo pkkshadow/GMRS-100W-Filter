@@ -88,6 +88,20 @@ For the power test, start at about 5 W and step up. Check coil temperature after
 - Clearance: there's at least 1 mm from the RF line to ground (`GMRS_BPF.kicad_dru`).
 - Checks (KiCad 10): DRC 0 errors, ERC 0, schematic-to-board parity 0. 4 silkscreen warnings are expected, from the L4/L5 outlines sitting over C5/C7.
 
+## Ordering PCBs (no KiCad needed)
+Download [`fab/GMRS_BPF_gerbers_rev_A.zip`](fab/GMRS_BPF_gerbers_rev_A.zip) and upload it as-is to JLCPCB, PCBWay, OSH Park, etc.
+The zip holds the Gerbers plus the Excellon drill file.
+
+| Setting | Value |
+|---|---|
+| Layers | 2 |
+| Size | 92 × 30 mm |
+| Thickness | **1.6 mm** (required for the edge-launch SMAs) |
+| Copper | 1 oz works; 2 oz preferred |
+| Min trace / space | 3 mm / 1 mm (any fab can do this) |
+| Holes | 0.4 mm vias, 1.5 mm coil holes |
+| Finish | HASL or ENIG |
+
 ## Legal note
 For GMRS mobile/base stations, transmitter output is limited to 50 W (47 CFR 95.1767). The 100 W rating is design margin.
 
@@ -96,6 +110,7 @@ For GMRS mobile/base stations, transmitter output is limited to 50 W (47 CFR 95.
 - `GMRS_BPF.pretty/`: custom footprints (1111 cap, air coils)
 - `GMRS_BPF.kicad_dru`: custom design rules
 - `BOM_Mouser.csv`: parts list for Mouser
+- `fab/GMRS_BPF_gerbers_rev_A.zip`: Gerbers and drill file, ready to order
 - `sim/gmrs_filter_sim.py`: circuit simulation (response, plus voltage, current and heat per part at 100 W)
 
 The design was optimized in Python (ABCD-matrix ladder sim with finite component Q), with values snapped to parts in stock at Mouser in Dec 2026.
