@@ -1,0 +1,10 @@
+*-backups/
+.mcp-backups/
+*.kicad_prl
+*.bak
+*.lck
+fp-info-cache
+*_drc_violations.json
+drc_report.txt
+erc_report.txt
+__pycache__/

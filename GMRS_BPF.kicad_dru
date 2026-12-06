@@ -1,0 +1,17 @@
+(version 1)
+
+# Edge-launch SMA pads must reach the board edge
+(rule "SMA edge launch"
+	(condition "A.memberOfFootprint('J1') || A.memberOfFootprint('J2') || B.memberOfFootprint('J1') || B.memberOfFootprint('J2')")
+	(constraint edge_clearance (min 0mm)))
+
+# 100 W at 50 ohm = ~100 V pk nominal, ~230 V pk inside the filter (more with high SWR).
+# Keep >= 1 mm between any RF net and ground copper (IPC-2221 B4, soldermask-coated, 301-500 V = 0.8 mm).
+(rule "RF high voltage clearance"
+	(condition "A.NetName != '/GND' && B.NetName == '/GND'")
+	(constraint clearance (min 1.0mm)))
+
+# Notch caps C5/C7 intentionally sit under their air coils (L4/L5) for minimum lead inductance.
+(rule "Notch cap under coil"
+	(condition "(A.Reference == 'C5' && B.Reference == 'L4') || (A.Reference == 'C7' && B.Reference == 'L5') || (A.Reference == 'L4' && B.Reference == 'C5') || (A.Reference == 'L5' && B.Reference == 'C7')")
+	(constraint courtyard_clearance (min -20mm)))

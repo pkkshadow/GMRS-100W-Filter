@@ -1,0 +1,68 @@
+(footprint "AirCoil_16AWG_D7.3mm_P5.08mm"
+  (version 20241229)
+  (generator "kicad-mcp")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "Hand-wound air coil, 16AWG on 3/16in mandrel (7.3mm OD), 1.5 turns, leads 5.08mm apart, axis along X")
+  (tags "inductor air coil THT 16AWG")
+
+  (property "Reference" "REF**" (at 2.54 -4.8 0)
+    (layer "F.SilkS")
+    (uuid "771aebe9-e32c-458b-91f9-2bf856a347ec")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Value" "AirCoil_16AWG_D7.3mm_P5.08mm" (at 2.54 4.8 0)
+    (layer "F.Fab")
+    (uuid "e894a436-de63-4a51-ac79-82e975ae9bd8")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property "Datasheet" "" (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "65c4cfa9-eb03-4a82-9d17-5aa17ee34afa")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+
+  (fp_rect
+    (start -1.6 -4.1)
+    (end 6.68 4.1)
+    (stroke (width 0.05) (type default))
+    (fill none)
+    (layer "F.CrtYd")
+    (uuid "191957a5-434b-4a53-a02a-139ce7475c38")
+  )
+
+  (fp_rect
+    (start 1.6 -3.8)
+    (end 3.48 3.8)
+    (stroke (width 0.15) (type default))
+    (fill none)
+    (layer "F.SilkS")
+    (uuid "4eba2dab-cb1f-49fb-b91b-cc975bb88c7d")
+  )
+
+  (fp_rect
+    (start -0.4 -3.65)
+    (end 5.48 3.65)
+    (stroke (width 0.1) (type default))
+    (fill none)
+    (layer "F.Fab")
+    (uuid "20a21b78-1614-4d81-9eec-24cb85b39215")
+  )
+
+  (pad "1" thru_hole circle
+    (at 0 0)
+    (size 2.6 2.6)
+    (drill 1.5)
+    (layers "*.Cu" "*.Mask")
+    (uuid "80d9a9f2-ded2-4e6e-847d-d8522ecfcd0a")
+  )
+
+  (pad "2" thru_hole circle
+    (at 5.08 0)
+    (size 2.6 2.6)
+    (drill 1.5)
+    (layers "*.Cu" "*.Mask")
+    (uuid "835b6415-e891-4667-bccd-8571b32a1eb9")
+  )
+
+)

@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "GMRS_BPF")(type "KiCad")(uri "${KIPRJMOD}/GMRS_BPF.pretty")(options "")(descr ""))
+)

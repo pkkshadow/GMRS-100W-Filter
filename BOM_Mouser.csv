@@ -1,0 +1,11 @@
+Reference,Value,Manufacturer,Manufacturer Part Number,Mouser Part Number,Qty per board,Notes
+C1,4.0pF +/-0.1pF 500V C0G 1111,Murata,GQM22M5C2H4R0BB01L,,1,High-Q RF
+C2,2.0pF +/-0.1pF 500V C0G 1111,Murata,GQM22M5C2H2R0BB01L,,1,High-Q RF
+C3,4.7pF +/-0.25pF 500V C0G 1111,Murata,GQM22M5C2H4R7CB01L,,1,High-Q RF
+C4,15pF 5% 500V C0G 1111,Murata,GQM22M5C2H150JB01L,,1,High-Q RF (GQM22M5C2H150GB01L = 2% option)
+C5,1.1pF +/-0.1pF 500V C0G 1111,Murata,GQM22M5C2H1R1BB01L,,1,High-Q RF - mounts under L4
+C6,16pF 5% 500V C0G 1111,Murata,GQM22M5C2H160JB01L,,1,High-Q RF
+C7,3.4pF +/-0.25pF 500V C0G 1111,Murata,GQM22M5C2H3R4CB01L,,1,High-Q RF - mounts under L5
+C8,6.5pF +/-0.25pF 500V C0G 1111,Murata,GQM22M5C2H6R5CB01L,,1,High-Q RF
+"J1,J2",SMA jack end launch .062in PCB,Amphenol RF,132289,523-132289,2,Edge-launch for 1.6mm board
+"L1-L5",16 AWG solid copper,Any,,,~12 in,Hand-wound air coils - bare/tinned/enamel solid copper from a hardware store is fine
