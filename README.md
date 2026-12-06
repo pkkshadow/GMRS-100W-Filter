@@ -74,6 +74,7 @@ Squeezing turns together raises inductance and lowers frequency. Spreading them 
 | `CoilForm_1-8in_L3_L5.stl` | 3.18 mm (1/8") | L3, L5 |
 
 **Printing:** stand the form up with the hex end on the bed. Use PETG or PLA at 0.12–0.16 mm layers, 100% infill, and a brim.
+The holes and the groove are drawn 0.3 mm oversize, to make up for FDM printing holes undersized. The bores are 2.3 mm and 1.9 mm, the anchor hole is 1.9 mm, and the groove is 1.75 mm wide. If your printer already prints holes to size, scale those back.
 **Stiffener:** slide a steel pin through the center hole. A 5/64" drill bit fits the 3/16" form and a 1/16" bit fits the 1/8" form. Otherwise the plastic can twist while you wind.
 
 **Winding:**
