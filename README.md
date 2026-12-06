@@ -65,6 +65,24 @@ Use 16 AWG (1.29 mm) solid copper. Bare, tinned or enameled all work; scrape ena
 
 Squeezing turns together raises inductance and lowers frequency. Spreading them lowers inductance and raises frequency.
 
+## Coil winding forms (3D printed)
+`print/` has two winding forms. Each has a spiral groove that sets the turn spacing for 16 AWG wire (2.58 mm pitch, one wire-width gap).
+
+| File | Coil inside diameter | Use for |
+|---|---|---|
+| `CoilForm_3-16in_L1_L2_L4.stl` | 4.76 mm (3/16") | L1, L2, L4 |
+| `CoilForm_1-8in_L3_L5.stl` | 3.18 mm (1/8") | L3, L5 |
+
+**Printing:** stand the form up with the hex end on the bed. Use PETG or PLA at 0.12–0.16 mm layers, 100% infill, and a brim.
+**Stiffener:** slide a steel pin through the center hole. A 5/64" drill bit fits the 3/16" form and a 1/16" bit fits the 1/8" form. Otherwise the plastic can twist while you wind.
+
+**Winding:**
+1. Clamp the hex end in a vise or drill chuck.
+2. Bend about 3 mm of the wire end 90° and push it into the small hole in the flange.
+3. Wind along the groove for the number of turns in the coil table.
+4. Unscrew the coil off the tip and clip the anchored end.
+5. Bend the leads down to match the PCB hole spacing.
+
 ## Build
 1. Solder C5 and C7 first, because they sit between the L4/L5 holes under the coils.
 2. Solder the rest of the caps.
@@ -111,6 +129,7 @@ For GMRS mobile/base stations, transmitter output is limited to 50 W (47 CFR 95.
 - `GMRS_BPF.kicad_dru`: custom design rules
 - `BOM_Mouser.csv`: parts list for Mouser
 - `fab/GMRS_BPF_gerbers_rev_A.zip`: Gerbers and drill file, ready to order
+- `print/`: 3D-printable coil winding forms (STL)
 - `sim/gmrs_filter_sim.py`: circuit simulation (response, plus voltage, current and heat per part at 100 W)
 
 The design was optimized in Python (ABCD-matrix ladder sim with finite component Q), with values snapped to parts in stock at Mouser in Dec 2026.
