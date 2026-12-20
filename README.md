@@ -134,3 +134,7 @@ For GMRS mobile/base stations, transmitter output is limited to 50 W (47 CFR 95.
 - `sim/gmrs_filter_sim.py`: circuit simulation (response, plus voltage, current and heat per part at 100 W)
 
 The design was optimized in Python (ABCD-matrix ladder sim with finite component Q), with values snapped to parts in stock at Mouser in Dec 2026.
+
+## License
+
+The original filter design, simulation code and documentation are licensed under [MITNC-1.0](LICENSE). Third-party library assets retain their own licenses.
